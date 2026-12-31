@@ -4,11 +4,12 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
+    "test": "tsx --env-file=.env.test --test src/app.test.ts",
     "seed": "tsx --env-file=.env src/seed.ts",
     "check": "tsc",
     "dev": "tsx watch --env-file=.env src/server.ts",
-    "try-ai": "tsx --env-file=.env src/try-extract.ts"
+    "try-ai": "tsx --env-file=.env src/try-extract.ts",
+    "evaluate": "tsx --env-file=.env src/evaluate.ts"
   },
   "keywords": [],
   "author": "",
