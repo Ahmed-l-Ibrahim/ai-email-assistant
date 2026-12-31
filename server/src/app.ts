@@ -5,6 +5,7 @@ import { writeReply } from "./reply.ts";
 
 export const app = express();
 app.use(express.json());
+app.use(express.static(`${import.meta.dirname}/../../web/dist`));
 
 app.param("id", (req, res, next, id) => {
   if (!/^\d{1,9}$/.test(id)) {
